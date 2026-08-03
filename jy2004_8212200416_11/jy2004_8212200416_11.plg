@@ -1,0 +1,43 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: jy2004_8212200416_11 - Win32 Debug--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\Users\ADMINI~1\AppData\Local\Temp\RSPCF52.tmp" with contents
+[
+/nologo /MDd /W3 /Gm /GX /ZI /Od /D "WIN32" /D "_DEBUG" /D "_WINDOWS" /D "_AFXDLL" /D "_MBCS" /Fp"Debug/jy2004_8212200416_11.pch" /Yu"stdafx.h" /Fo"Debug/" /Fd"Debug/" /FD /GZ /c 
+"C:\Users\Administrator\Desktop\jy2004_8212200416_11\jy2004_8212200416_11View.cpp"
+]
+Creating command line "cl.exe @C:\Users\ADMINI~1\AppData\Local\Temp\RSPCF52.tmp" 
+Creating temporary file "C:\Users\ADMINI~1\AppData\Local\Temp\RSPCF63.tmp" with contents
+[
+/nologo /subsystem:windows /incremental:yes /pdb:"Debug/jy2004_8212200416_11.pdb" /debug /machine:I386 /out:"Debug/jy2004_8212200416_11.exe" /pdbtype:sept 
+.\Debug\dlg_cal.obj
+.\Debug\dlg_cop.obj
+.\Debug\dlg_dis.obj
+.\Debug\dlg_login.obj
+.\Debug\jy2004_8212200416_11.obj
+.\Debug\jy2004_8212200416_11Doc.obj
+.\Debug\jy2004_8212200416_11View.obj
+.\Debug\MainFrm.obj
+.\Debug\StdAfx.obj
+.\Debug\jy2004_8212200416_11.res
+]
+Creating command line "link.exe @C:\Users\ADMINI~1\AppData\Local\Temp\RSPCF63.tmp"
+<h3>Output Window</h3>
+Compiling...
+jy2004_8212200416_11View.cpp
+C:\Users\Administrator\Desktop\jy2004_8212200416_11\jy2004_8212200416_11View.cpp(96) : warning C4244: 'argument' : conversion from 'double' to 'int', possible loss of data
+C:\Users\Administrator\Desktop\jy2004_8212200416_11\jy2004_8212200416_11View.cpp(96) : warning C4244: 'argument' : conversion from 'double' to 'int', possible loss of data
+Linking...
+
+
+
+<h3>Results</h3>
+jy2004_8212200416_11.exe - 0 error(s), 0 warning(s)
+</pre>
+</body>
+</html>

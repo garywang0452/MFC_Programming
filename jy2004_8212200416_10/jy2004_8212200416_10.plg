@@ -1,0 +1,37 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: jy2004_8212200416_10 - Win32 Debug--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\Users\Mirror\AppData\Local\Temp\RSP9156.tmp" with contents
+[
+/nologo /MDd /W3 /Gm /GX /ZI /Od /D "WIN32" /D "_DEBUG" /D "_WINDOWS" /D "_AFXDLL" /D "_MBCS" /Fp"Debug/jy2004_8212200416_10.pch" /Yu"stdafx.h" /Fo"Debug/" /Fd"Debug/" /FD /GZ   /c 
+"D:\Microsoft Visual Studio\MyProjects\jy2004_8212200416_10\jy2004_8212200416_10View.cpp"
+]
+Creating command line "cl.exe @C:\Users\Mirror\AppData\Local\Temp\RSP9156.tmp" 
+Creating temporary file "C:\Users\Mirror\AppData\Local\Temp\RSP9157.tmp" with contents
+[
+/nologo /subsystem:windows /incremental:yes /pdb:"Debug/jy2004_8212200416_10.pdb" /debug /machine:I386 /out:"Debug/jy2004_8212200416_10.exe" /pdbtype:sept 
+".\Debug\jy2004_8212200416_10.obj"
+".\Debug\StdAfx.obj"
+".\Debug\MainFrm.obj"
+".\Debug\jy2004_8212200416_10Doc.obj"
+".\Debug\jy2004_8212200416_10View.obj"
+".\Debug\jy2004_8212200416_10.res"
+]
+Creating command line "link.exe @C:\Users\Mirror\AppData\Local\Temp\RSP9157.tmp"
+<h3>Output Window</h3>
+Compiling...
+jy2004_8212200416_10View.cpp
+Linking...
+
+
+
+<h3>Results</h3>
+jy2004_8212200416_10.exe - 0 error(s), 0 warning(s)
+</pre>
+</body>
+</html>
